@@ -8,7 +8,7 @@ export default function Hero() {
         <video
           className="h-full w-full object-cover"
           style={{ objectPosition: 'center 50%' }}
-          src="https://storage.googleapis.com/lauken_web/lauken-web/proyectos/videos/las-palmas/banner-laspalmas.mp4"
+          src="https://storage.googleapis.com/lauken_web/lagorapel_propiedades/Main/videos/BANNER%20PAGINA%20LRP.mp4"
           autoPlay
           muted
           loop
