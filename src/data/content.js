@@ -4,7 +4,7 @@
 // tinta renderizada de ambos (relacion 1,48:1), que es lo que se percibe como "mismo tamano".
 export const brands = [
   { name: 'Laukén', tag: 'INMOBILIARIA', subtitle: 'Proyectos junto al lago', color: 'navy', url: 'https://lauken.cl/', logo: '/assets/logo-lauken-lockup.png', logoWidth: '80%' },
-  { name: 'Goycoolea', tag: 'PROPIEDADES', subtitle: 'Propiedades junto al lago', color: 'ink', url: 'https://goycooleapropiedades.cl/', logo: '/assets/logo-goycoolea-lockup.png', logoWidth: '54%' },
+  { name: 'Goycoolea', tag: 'PROPIEDADES', subtitle: 'Propiedades junto al lago', color: 'ink', url: 'https://goycooleapropiedades.cl/Todos_los_tipos/Venta_y_Arriendo/Todas_las_comunas?lesp=1', logo: '/assets/logo-goycoolea-lockup.png', logoWidth: '54%' },
 ];
 
 export const categories = [
@@ -34,11 +34,11 @@ export const properties = [
     badgeColor: 'rgba(34,62,63,.94)',
     title: 'Casa a orilla de Lago Rapel',
     subtitle: 'Propiedad seleccionada',
-    price: 'UF 27.500',
+    price: 'UF 25.000',
     placeholder: 'Foto Casa a orilla de Lago Rapel',
     img: '/assets/prop-casa.jpg',
-    imgPos: 'center 78%',
-    url: 'https://www.goycooleapropiedades.cl//fichaPropiedad.aspx?i=159478',
+    imgPos: 'center 50%',
+    url: 'https://www.goycooleapropiedades.cl//fichaPropiedad.aspx?i=160646',
     features: ['Vista al lago', 'Acceso cercano', 'Excelente ubicación'],
   },
   {
